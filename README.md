@@ -11,6 +11,10 @@
 
 Lauraitis A., Maskeliūnas R., Damaševičius R. "ANN and Fuzzy Logic Based Model to Evaluate Huntington Disease Symptoms." *Journal of Healthcare Engineering* 2018, volume 2018, Article ID 4581272. [doi:10.1155/2018/4581272](https://doi.org/10.1155/2018/4581272) · [Europe PMC](https://europepmc.org/article/PMC/PMC5866873).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 8, "Example of hybrid model results for evaluation of a single test subject." Panel (a) has, for three modes (2, 3 and 5 on-screen objects, 2 + 3 + 5 = 10 attempts), the two features of the reaction test, `rt1` and `delta1` ("data portion 1"), the ANN's prediction for each attempt, then `rt2`, `delta2` and the ANN prediction again ("data portion 2"). Panel (b) averages the predictions per mode and gives the fuzzy system's result. `table8.csv` has panel (a) transcribed.
@@ -180,7 +184,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated.** None in the article.
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
